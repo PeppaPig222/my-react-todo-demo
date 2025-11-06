@@ -1,3 +1,4 @@
+# node v20.19.5(npm v10.8.2)
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
