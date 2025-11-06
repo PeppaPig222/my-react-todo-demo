@@ -1,5 +1,9 @@
 # node v20.19.5(npm v10.8.2)
 # React + Vite
+# pages上线
+指令：
+npm run build
+npm run deploy
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
